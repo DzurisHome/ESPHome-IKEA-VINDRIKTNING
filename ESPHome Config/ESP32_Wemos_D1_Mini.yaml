@@ -35,7 +35,7 @@ wifi:
     gateway: #Router IP
     subnet: #Router Subnet IP
   ap:
-    ssid: "IKEA VINDRIKTNING Dzuriš Home AP"
+    ssid: "VINDRIKTNING Dzuriš Home AP"
     password: #Access Point password or !secret ap_password
     ap_timeout: 6min
   reboot_timeout: 15min
